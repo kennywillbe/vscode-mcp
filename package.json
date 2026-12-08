@@ -68,7 +68,8 @@
       "ajv>fast-uri": ">=3.1.9 <4",
       "js-yaml": ">=4.3.2 <5",
       "@modelcontextprotocol/sdk>hono": ">=4.13.11 <5",
-      "qs": ">=6.16.1 <7"
+      "qs": ">=6.16.1 <7",
+      "cross-spawn": ">=7.1.1 <8"
     }
   }
 }

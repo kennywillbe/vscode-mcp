@@ -74,7 +74,7 @@
     "watch": "tsc --noEmit -p tsconfig.json --watch"
   },
   "dependencies": {
-    "vscode-jsonrpc": "10.0.0",
+    "vscode-jsonrpc": "10.0.2",
     "zod": "4.6.7"
   }
 }

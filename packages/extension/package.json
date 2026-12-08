@@ -6,13 +6,13 @@
   "publisher": "vscode-mcp",
   "description": "Secure local MCP access to VS Code IDE capabilities for coding agents.",
   "license": "Apache-2.0",
-  "homepage": "https://github.com/kennywillbe/vscode-mcp#readme",
+  "homepage": "https://github.com/emresimseeek/vscode-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kennywillbe/vscode-mcp.git"
+    "url": "https://github.com/emresimseeek/vscode-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/kennywillbe/vscode-mcp/issues"
+    "url": "https://github.com/emresimseeek/vscode-mcp/issues"
   },
   "qna": false,
   "markdown": "github",
@@ -283,7 +283,7 @@
   },
   "dependencies": {
     "@vscode-mcp/protocol": "workspace:*",
-    "vscode-jsonrpc": "10.0.0"
+    "vscode-jsonrpc": "10.0.2"
   },
   "devDependencies": {
     "@types/mocha": "10.0.10",

@@ -18,7 +18,7 @@ configurations.
 The setup command verifies and installs the bundled server under VS Code's user storage.
 The standalone checksummed server archive remains available from GitHub Releases for
 manual installations. See the complete
-[installation guide](https://github.com/kennywillbe/vscode-mcp/blob/main/docs/installation.md).
+[installation guide](https://github.com/emresimseeek/vscode-mcp/blob/main/docs/installation.md).
 
 ## Capabilities
 
@@ -65,11 +65,11 @@ workspaces, Snap, and Flatpak are not supported and fail closed.
 
 ## Security and privacy
 
-Review the [security policy](https://github.com/kennywillbe/vscode-mcp/security/policy)
+Review the [security policy](https://github.com/emresimseeek/vscode-mcp/security/policy)
 before reporting a vulnerability. The extension does not send telemetry or workspace
 content to the project maintainers. See the
-[privacy statement](https://github.com/kennywillbe/vscode-mcp/blob/main/PRIVACY.md) for
+[privacy statement](https://github.com/emresimseeek/vscode-mcp/blob/main/PRIVACY.md) for
 the boundary between this local bridge and the user's MCP client/model.
 
 Documentation, support, source, checksums, SBOM, and complete release artifacts are in
-the [GitHub repository](https://github.com/kennywillbe/vscode-mcp).
+the [GitHub repository](https://github.com/emresimseeek/vscode-mcp).

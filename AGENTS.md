@@ -198,10 +198,10 @@ test unless the maintained contract itself intentionally changes.
 
 ## Distribution and publishing
 
-- The maintainer has authorized creation of `kennywillbe/vscode-mcp` as a private GitHub
-  repository for final setup. Do not change it to public, tag, create a release, upload
-  an artifact, or publish a Marketplace item without separate action-time maintainer
-  approval.
+- The maintainer has authorized creation of `emresimseeek/vscode-mcp` as a private
+  GitHub repository for final setup. Do not change it to public, tag, create a release,
+  upload an artifact, or publish a Marketplace item without separate action-time
+  maintainer approval.
 - The first public repository state, GitHub Release, and Marketplace version are
   `1.0.0`; there are no public preview or `0.x` releases.
 - GitHub Releases are the canonical complete-product distribution. They contain the

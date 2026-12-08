@@ -13,7 +13,7 @@ GitHub release artifacts. Extension and server versions must match.
 ## Reporting a vulnerability
 
 Do not open a public issue for a suspected vulnerability. Use GitHub's
-[private vulnerability report](https://github.com/kennywillbe/vscode-mcp/security/advisories/new)
+[private vulnerability report](https://github.com/emresimseeek/vscode-mcp/security/advisories/new)
 and include:
 
 - The affected revision or release.

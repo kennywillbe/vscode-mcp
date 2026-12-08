@@ -1,6 +1,6 @@
 # Support
 
-Use [GitHub Issues](https://github.com/kennywillbe/vscode-mcp/issues) for reproducible
+Use [GitHub Issues](https://github.com/emresimseeek/vscode-mcp/issues) for reproducible
 bugs and feature requests. Consult the installation and agent-usage guides before filing
 a setup issue.
 

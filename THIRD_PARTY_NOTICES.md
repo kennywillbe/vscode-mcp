@@ -502,7 +502,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 --- END LICENSE ---
 
-## cross-spawn 7.0.6
+## cross-spawn 7.1.2
 
 - License: `MIT`
 - Included in: server

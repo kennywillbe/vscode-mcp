@@ -967,12 +967,13 @@ export async function verifyVsixArtifact(filePath, vscodeEngine) {
     extensionManifest.main !== './dist/extension.js' ||
     extensionManifest.icon !== 'images/icon.png' ||
     extensionManifest.engines?.vscode !== vscodeEngine ||
-    extensionManifest.homepage !== 'https://github.com/kennywillbe/vscode-mcp#readme' ||
+    extensionManifest.homepage !==
+      'https://github.com/emresimseeek/vscode-mcp#readme' ||
     extensionManifest.repository?.type !== 'git' ||
     extensionManifest.repository?.url !==
-      'https://github.com/kennywillbe/vscode-mcp.git' ||
+      'https://github.com/emresimseeek/vscode-mcp.git' ||
     extensionManifest.bugs?.url !==
-      'https://github.com/kennywillbe/vscode-mcp/issues' ||
+      'https://github.com/emresimseeek/vscode-mcp/issues' ||
     extensionManifest.qna !== false ||
     extensionManifest.markdown !== 'github' ||
     extensionManifest.pricing !== 'Free' ||

@@ -62,8 +62,8 @@ importers:
         specifier: workspace:*
         version: link:../protocol
       vscode-jsonrpc:
-        specifier: 10.0.0
-        version: 10.0.0
+        specifier: 10.0.2
+        version: 10.0.2
     devDependencies:
       '@types/mocha':
         specifier: 10.0.10
@@ -81,8 +81,8 @@ importers:
   packages/protocol:
     dependencies:
       vscode-jsonrpc:
-        specifier: 10.0.0
-        version: 10.0.0
+        specifier: 10.0.2
+        version: 10.0.2
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -96,8 +96,8 @@ importers:
         specifier: workspace:*
         version: link:../protocol
       vscode-jsonrpc:
-        specifier: 10.0.0
-        version: 10.0.0
+        specifier: 10.0.2
+        version: 10.0.2
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -2282,8 +2282,8 @@ packages:
       jsdom:
         optional: true
 
-  vscode-jsonrpc@10.0.0:
-    resolution: {integrity: sha512-USSfxg0vDIpTQqlQBGxF3mBARyoS8cU7LHLpbYNh6dOJt32dlskxPWB0Irrh5TllTmyf7oNLAvqDqzklbwwnpA==}
+  vscode-jsonrpc@10.0.2:
+    resolution: {integrity: sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==}
     engines: {node: '>=14.17.0'}
 
   which@2.0.2:
@@ -4462,7 +4462,7 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vscode-jsonrpc@10.0.0: {}
+  vscode-jsonrpc@10.0.2: {}
 
   which@2.0.2:
     dependencies:
